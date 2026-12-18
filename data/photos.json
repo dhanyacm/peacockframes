@@ -1,0 +1,645 @@
+{
+ "_note": "Photograph catalogue. Entries with \"placeholder\": true are samples; delete them as you add real photographs. See README.",
+ "photos": [
+  {
+   "id": "sample-01",
+   "file": "",
+   "title": "Sample frame 1",
+   "collection": "nature",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a nature photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "nature"
+   ],
+   "featured": true,
+   "flickrUrl": "",
+   "width": 6400,
+   "height": 3600,
+   "color": "#8a7f5f",
+   "placeholder": true
+  },
+  {
+   "id": "sample-02",
+   "file": "",
+   "title": "Sample frame 2",
+   "collection": "nature",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a nature photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "nature"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 2000,
+   "height": 1600,
+   "color": "#6f7f55",
+   "placeholder": true
+  },
+  {
+   "id": "sample-03",
+   "file": "",
+   "title": "Sample frame 3",
+   "collection": "nature",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a nature photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "nature"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 800,
+   "height": 1200,
+   "color": "#44574a",
+   "placeholder": true
+  },
+  {
+   "id": "sample-04",
+   "file": "",
+   "title": "Sample frame 4",
+   "collection": "nature",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a nature photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "nature"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 800,
+   "height": 1200,
+   "color": "#97a07a",
+   "placeholder": true
+  },
+  {
+   "id": "sample-05",
+   "file": "",
+   "title": "Sample frame 5",
+   "collection": "portraits",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a portraits photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "portraits"
+   ],
+   "featured": true,
+   "flickrUrl": "",
+   "width": 1200,
+   "height": 800,
+   "color": "#44574a",
+   "placeholder": true
+  },
+  {
+   "id": "sample-06",
+   "file": "",
+   "title": "Sample frame 6",
+   "collection": "portraits",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a portraits photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "portraits"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 1600,
+   "height": 1200,
+   "color": "#6f7f55",
+   "placeholder": true
+  },
+  {
+   "id": "sample-07",
+   "file": "",
+   "title": "Sample frame 7",
+   "collection": "portraits",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a portraits photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "portraits"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 800,
+   "height": 1200,
+   "color": "#5c6a3e",
+   "placeholder": true
+  },
+  {
+   "id": "sample-08",
+   "file": "",
+   "title": "Sample frame 8",
+   "collection": "portraits",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a portraits photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "portraits"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 2000,
+   "height": 1600,
+   "color": "#b59d6a",
+   "placeholder": true
+  },
+  {
+   "id": "sample-09",
+   "file": "",
+   "title": "Sample frame 9",
+   "collection": "everyday-life",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a everyday life photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "everyday-life"
+   ],
+   "featured": true,
+   "flickrUrl": "",
+   "width": 1600,
+   "height": 1200,
+   "color": "#b59d6a",
+   "placeholder": true
+  },
+  {
+   "id": "sample-10",
+   "file": "",
+   "title": "Sample frame 10",
+   "collection": "everyday-life",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a everyday life photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "everyday-life"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 2000,
+   "height": 1600,
+   "color": "#6f7f55",
+   "placeholder": true
+  },
+  {
+   "id": "sample-11",
+   "file": "",
+   "title": "Sample frame 11",
+   "collection": "everyday-life",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a everyday life photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "everyday-life"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 800,
+   "height": 1200,
+   "color": "#7b8c78",
+   "placeholder": true
+  },
+  {
+   "id": "sample-12",
+   "file": "",
+   "title": "Sample frame 12",
+   "collection": "everyday-life",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a everyday life photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "everyday-life"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 1200,
+   "height": 800,
+   "color": "#7e6440",
+   "placeholder": true
+  },
+  {
+   "id": "sample-13",
+   "file": "",
+   "title": "Sample frame 13",
+   "collection": "architecture",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a architecture photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "architecture"
+   ],
+   "featured": true,
+   "flickrUrl": "",
+   "width": 2000,
+   "height": 1600,
+   "color": "#6f7f55",
+   "placeholder": true
+  },
+  {
+   "id": "sample-14",
+   "file": "",
+   "title": "Sample frame 14",
+   "collection": "architecture",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a architecture photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "architecture"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 1600,
+   "height": 1200,
+   "color": "#6f7f55",
+   "placeholder": true
+  },
+  {
+   "id": "sample-15",
+   "file": "",
+   "title": "Sample frame 15",
+   "collection": "architecture",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a architecture photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "architecture"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 400,
+   "height": 400,
+   "color": "#a98d6a",
+   "placeholder": true
+  },
+  {
+   "id": "sample-16",
+   "file": "",
+   "title": "Sample frame 16",
+   "collection": "architecture",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a architecture photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "architecture"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 2000,
+   "height": 1600,
+   "color": "#8a7f5f",
+   "placeholder": true
+  },
+  {
+   "id": "sample-17",
+   "file": "",
+   "title": "Sample frame 17",
+   "collection": "flowers",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a flowers photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "flowers"
+   ],
+   "featured": true,
+   "flickrUrl": "",
+   "width": 800,
+   "height": 1200,
+   "color": "#7e6440",
+   "placeholder": true
+  },
+  {
+   "id": "sample-18",
+   "file": "",
+   "title": "Sample frame 18",
+   "collection": "flowers",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a flowers photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "flowers"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 1200,
+   "height": 1600,
+   "color": "#44574a",
+   "placeholder": true
+  },
+  {
+   "id": "sample-19",
+   "file": "",
+   "title": "Sample frame 19",
+   "collection": "flowers",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a flowers photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "flowers"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 400,
+   "height": 400,
+   "color": "#b59d6a",
+   "placeholder": true
+  },
+  {
+   "id": "sample-20",
+   "file": "",
+   "title": "Sample frame 20",
+   "collection": "flowers",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a flowers photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "flowers"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 1600,
+   "height": 1200,
+   "color": "#97a07a",
+   "placeholder": true
+  },
+  {
+   "id": "sample-21",
+   "file": "",
+   "title": "Sample frame 21",
+   "collection": "animals",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a animals photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "animals"
+   ],
+   "featured": true,
+   "flickrUrl": "",
+   "width": 800,
+   "height": 1200,
+   "color": "#44574a",
+   "placeholder": true
+  },
+  {
+   "id": "sample-22",
+   "file": "",
+   "title": "Sample frame 22",
+   "collection": "animals",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a animals photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "animals"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 800,
+   "height": 1200,
+   "color": "#7e6440",
+   "placeholder": true
+  },
+  {
+   "id": "sample-23",
+   "file": "",
+   "title": "Sample frame 23",
+   "collection": "animals",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a animals photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "animals"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 1200,
+   "height": 800,
+   "color": "#7e6440",
+   "placeholder": true
+  },
+  {
+   "id": "sample-24",
+   "file": "",
+   "title": "Sample frame 24",
+   "collection": "animals",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a animals photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "animals"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 1600,
+   "height": 1200,
+   "color": "#c4b183",
+   "placeholder": true
+  },
+  {
+   "id": "sample-25",
+   "file": "",
+   "title": "Sample frame 25",
+   "collection": "travel",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a travel photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "travel"
+   ],
+   "featured": true,
+   "flickrUrl": "",
+   "width": 2000,
+   "height": 1600,
+   "color": "#97a07a",
+   "placeholder": true
+  },
+  {
+   "id": "sample-26",
+   "file": "",
+   "title": "Sample frame 26",
+   "collection": "travel",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a travel photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "travel"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 1600,
+   "height": 2000,
+   "color": "#7e6440",
+   "placeholder": true
+  },
+  {
+   "id": "sample-27",
+   "file": "",
+   "title": "Sample frame 27",
+   "collection": "travel",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a travel photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "travel"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 1600,
+   "height": 2000,
+   "color": "#97a07a",
+   "placeholder": true
+  },
+  {
+   "id": "sample-28",
+   "file": "",
+   "title": "Sample frame 28",
+   "collection": "travel",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a travel photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "travel"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 1200,
+   "height": 1600,
+   "color": "#7b8c78",
+   "placeholder": true
+  },
+  {
+   "id": "sample-29",
+   "file": "",
+   "title": "Sample frame 29",
+   "collection": "art",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a art and creative photography photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "art"
+   ],
+   "featured": true,
+   "flickrUrl": "",
+   "width": 400,
+   "height": 400,
+   "color": "#7b8c78",
+   "placeholder": true
+  },
+  {
+   "id": "sample-30",
+   "file": "",
+   "title": "Sample frame 30",
+   "collection": "art",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a art and creative photography photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "art"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 800,
+   "height": 1200,
+   "color": "#7e6440",
+   "placeholder": true
+  },
+  {
+   "id": "sample-31",
+   "file": "",
+   "title": "Sample frame 31",
+   "collection": "art",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a art and creative photography photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "art"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 1200,
+   "height": 1600,
+   "color": "#44574a",
+   "placeholder": true
+  },
+  {
+   "id": "sample-32",
+   "file": "",
+   "title": "Sample frame 32",
+   "collection": "art",
+   "description": "Placeholder. Replace with one of your photographs.",
+   "alt": "Placeholder for a art and creative photography photograph",
+   "location": "",
+   "date": "",
+   "tags": [
+    "sample",
+    "art"
+   ],
+   "featured": false,
+   "flickrUrl": "",
+   "width": 1600,
+   "height": 2000,
+   "color": "#97a07a",
+   "placeholder": true
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+  "_note": "'cover' is a photo id. Leave empty to use the first featured photo of the collection.",
+  "collections": [
+    {
+      "id": "nature",
+      "title": "Nature's Palette",
+      "subtitle": "Nature",
+      "description": "Light, colour and the quiet detail of the natural world.",
+      "cover": ""
+    },
+    {
+      "id": "portraits",
+      "title": "Soulful Studies",
+      "subtitle": "Portraits",
+      "description": "People, looked at closely.",
+      "cover": ""
+    },
+    {
+      "id": "everyday-life",
+      "title": "Pulse of Life",
+      "subtitle": "Everyday life",
+      "description": "Ordinary moments that made me stop.",
+      "cover": ""
+    },
+    {
+      "id": "architecture",
+      "title": "Structural Poetry",
+      "subtitle": "Architecture",
+      "description": "Lines, light and the shape of built places.",
+      "cover": ""
+    },
+    {
+      "id": "flowers",
+      "title": "Floral Finesse",
+      "subtitle": "Flowers",
+      "description": "Petals, textures and small gardens.",
+      "cover": ""
+    },
+    {
+      "id": "animals",
+      "title": "Noah's Ark",
+      "subtitle": "Animals",
+      "description": "Creatures met along the way.",
+      "cover": ""
+    },
+    {
+      "id": "travel",
+      "title": "Traveller's Tapestry",
+      "subtitle": "Travel",
+      "description": "Places seen in passing.",
+      "cover": ""
+    },
+    {
+      "id": "art",
+      "title": "Artful Realms",
+      "subtitle": "Art and creative photography",
+      "description": "Experiments, abstractions and visual play.",
+      "cover": ""
+    }
+  ]
+}

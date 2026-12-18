@@ -1,0 +1,25 @@
+{
+  "_note": "Site-wide settings. Leave 'instagram' and comments 'shortname' empty until you have them; the site hides or explains what is not configured.",
+  "title": "Peacock Frames",
+  "tagline": "A world, in passing.",
+  "photographer": "Dhanya CM",
+  "siteUrl": "https://dhanyacm.github.io/peacockframes/",
+  "intro": "Photography is my way of keeping the moments that might otherwise disappear. From the details of nature to unfamiliar places, architecture, art and everyday life, this is a collection of moments that made me pause and look closer.",
+  "heroLine": "A personal photography journal.",
+  "flickr": "https://www.flickr.com/photos/dhanyacm/",
+  "instagram": "",
+  "copyright": "© Dhanya CM. All rights reserved.",
+  "about": {
+    "paragraphs": [
+      "Peacock Frames is the personal photography journal of Dhanya CM.",
+      "Photography is my way of keeping the moments that might otherwise disappear. From the details of nature to unfamiliar places, architecture, art and everyday life, this is a collection of moments that made me pause and look closer.",
+      "This is a journal, not a business: there is nothing to buy here. Browse at your own pace, and leave a comment if something stays with you."
+    ],
+    "inspiration": ""
+  },
+  "comments": {
+    "provider": "disqus",
+    "shortname": ""
+  },
+  "pageSize": 24
+}

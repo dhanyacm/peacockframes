@@ -1,1 +1,3 @@
-_site/
+incoming/
+originals/
+__pycache__/
